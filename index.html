@@ -1,1 +1,247 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prince Digital Store</title>
 
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f7f5;
+  color: #172b35;
+}
+
+header {
+  padding: 25px 18px 35px;
+  color: white;
+  background: linear-gradient(120deg, #6d28d9, #2563eb);
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+nav h2 {
+  font-size: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.hero {
+  margin-top: 30px;
+}
+
+.hero h1 {
+  font-size: 34px;
+  line-height: 1.2;
+}
+
+.hero p {
+  line-height: 1.7;
+}
+
+main {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px #00000012;
+  border: 1px solid #e3eaf0;
+}
+
+.preview {
+  background: linear-gradient(135deg, #ede9fe, #dbeafe);
+  padding: 25px 15px;
+}
+
+.screen {
+  background: #172b35;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.screen h2 {
+  color: #c4b5fd;
+}
+
+.details {
+  padding: 20px;
+}
+
+.tag {
+  color: #7c3aed;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.price {
+  color: #7c3aed;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.old {
+  color: #89949c;
+  text-decoration: line-through;
+  margin-left: 8px;
+}
+
+.discount {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  padding: 7px;
+  border-radius: 7px;
+  margin-left: 5px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: 0;
+  border-radius: 12px;
+  background: linear-gradient(100deg, #7c3aed, #2563eb);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.info {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #e9e4ff;
+  line-height: 1.7;
+}
+
+footer {
+  background: #172b35;
+  color: white;
+  text-align: center;
+  padding: 22px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 18px;
+  background: #20c767;
+  color: white;
+  padding: 17px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 22px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h2>✦ Prince Digital Store</h2>
+    <a href="#products">Products</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Apna Product Chunein</h1>
+    <p>Software aur digital products ke liye WhatsApp par order karein.</p>
+  </div>
+</header>
+
+<main id="products">
+  <div class="card">
+
+    <div class="preview">
+      <div class="screen">
+        <h2>OCEAN</h2>
+        <h3>TATKAL SOFTWARE</h3>
+        <p>Software Product Preview</p>
+        <p>⚙️ Settings | ⏱ Timer</p>
+        <p>Booking Dashboard</p>
+      </div>
+    </div>
+
+    <div class="details">
+      <span class="tag">TATKAL BOOKING SOFTWARE</span>
+
+      <h2>OCEAN Tatkal Software</h2>
+
+      <p>
+        Software ki details, availability aur license
+        ke liye WhatsApp par sampark karein.
+      </p>
+
+      <div>
+        <span class="price">₹1,599</span>
+        <span class="old">₹1,999</span>
+        <span class="discount">20% OFF</span>
+      </div>
+
+      <button onclick="orderProduct()">
+        🟢 WhatsApp par Order Karein
+      </button>
+    </div>
+  </div>
+
+  <div class="info">
+    <b>Order kaise karein?</b>
+    <p>1. WhatsApp order button par click karein.</p>
+    <p>2. Product ka message khul jayega.</p>
+    <p>3. Details confirm karke order karein.</p>
+  </div>
+</main>
+
+<footer>
+  © 2026 Prince Digital Store
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/918210609167"
+   target="_blank"
+   aria-label="WhatsApp">
+   ☎
+</a>
+
+<script>
+function orderProduct() {
+  const number = "918210609167";
+
+  const message =
+    "Namaste, mujhe OCEAN Tatkal Software ki details aur order karna hai.";
+
+  const url =
+    "https://wa.me/" + number +
+    "?text=" + encodeURIComponent(message);
+
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
