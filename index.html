@@ -1,247 +1,267 @@
+
 <!DOCTYPE html>
 <html lang="hi">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Prince Digital Store</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Prince Digital Store - Software products, prices and WhatsApp support.">
+<title>Prince Digital Store | Home</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #f2f7f5;
-  color: #172b35;
-}
-
-header {
-  padding: 25px 18px 35px;
-  color: white;
-  background: linear-gradient(120deg, #6d28d9, #2563eb);
-}
-
-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
-}
-
-nav h2 {
-  font-size: 20px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  border: 1px solid white;
-  border-radius: 10px;
-  padding: 10px;
-}
-
-.hero {
-  margin-top: 30px;
-}
-
-.hero h1 {
-  font-size: 34px;
-  line-height: 1.2;
-}
-
-.hero p {
-  line-height: 1.7;
-}
-
-main {
-  max-width: 750px;
-  margin: 25px auto;
-  padding: 0 15px;
-}
-
-.card {
-  background: white;
-  border-radius: 18px;
-  overflow: hidden;
-  box-shadow: 0 8px 25px #00000012;
-  border: 1px solid #e3eaf0;
-}
-
-.preview {
-  background: linear-gradient(135deg, #ede9fe, #dbeafe);
-  padding: 25px 15px;
-}
-
-.screen {
-  background: #172b35;
-  color: white;
-  padding: 20px;
-  border-radius: 12px;
-  text-align: center;
-}
-
-.screen h2 {
-  color: #c4b5fd;
-}
-
-.details {
-  padding: 20px;
-}
-
-.tag {
-  color: #7c3aed;
-  font-size: 12px;
-  font-weight: bold;
-  letter-spacing: 1px;
-}
-
-.price {
-  color: #7c3aed;
-  font-size: 28px;
-  font-weight: bold;
-}
-
-.old {
-  color: #89949c;
-  text-decoration: line-through;
-  margin-left: 8px;
-}
-
-.discount {
-  display: inline-block;
-  background: #fef3c7;
-  color: #92400e;
-  padding: 7px;
-  border-radius: 7px;
-  margin-left: 5px;
-}
-
-button {
-  width: 100%;
-  padding: 15px;
-  margin-top: 15px;
-  border: 0;
-  border-radius: 12px;
-  background: linear-gradient(100deg, #7c3aed, #2563eb);
-  color: white;
-  font-size: 16px;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.info {
-  margin-top: 20px;
-  padding: 18px;
-  border-radius: 12px;
-  background: #e9e4ff;
-  line-height: 1.7;
-}
-
-footer {
-  background: #172b35;
-  color: white;
-  text-align: center;
-  padding: 22px;
-}
-
-.whatsapp {
-  position: fixed;
-  bottom: 20px;
-  right: 18px;
-  background: #20c767;
-  color: white;
-  padding: 17px;
-  border-radius: 50%;
-  text-decoration: none;
-  font-size: 22px;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f5f7ff;color:#172033}
+header{background:linear-gradient(120deg,#6d28d9,#2563eb);color:white;padding:20px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+nav h2{margin:0;font-size:21px}
+nav a{color:white;text-decoration:none;margin:5px;font-weight:bold}
+.hero{text-align:center;padding:55px 15px 65px;background:linear-gradient(120deg,#6d28d9,#2563eb);color:white}
+.hero h1{font-size:35px;margin:0 0 15px}
+.hero p{line-height:1.8}
+.btn{display:inline-block;background:#fff;color:#5b21b6;padding:13px 20px;border-radius:10px;text-decoration:none;font-weight:bold;margin:8px}
+section{max-width:1000px;margin:30px auto;padding:0 15px}
+h2{text-align:center}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.box{background:white;padding:22px;border-radius:15px;box-shadow:0 5px 20px #17203312;text-align:center}
+.box p{line-height:1.7}
+footer{background:#172033;color:white;text-align:center;padding:22px;margin-top:35px}
 </style>
 </head>
-
 <body>
-
 <header>
-  <nav>
-    <h2>✦ Prince Digital Store</h2>
-    <a href="#products">Products</a>
-  </nav>
-
-  <div class="hero">
-    <h1>Apna Product Chunein</h1>
-    <p>Software aur digital products ke liye WhatsApp par order karein.</p>
-  </div>
+<nav>
+<h2>✦ Prince Digital Store</h2>
+<div>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
 </header>
 
-<main id="products">
-  <div class="card">
+<div class="hero">
+<h1>Welcome to Prince Digital Store</h1>
+<p>Apna pasandida software chunein aur WhatsApp par order ki details paayein.</p>
+<a class="btn" href="products.html">🛍️ All Products Dekhein</a>
+<a class="btn" href="contact.html">📞 Contact Karein</a>
+</div>
 
-    <div class="preview">
-      <div class="screen">
-        <h2>OCEAN</h2>
-        <h3>TATKAL SOFTWARE</h3>
-        <p>Software Product Preview</p>
-        <p>⚙️ Settings | ⏱ Timer</p>
-        <p>Booking Dashboard</p>
-      </div>
-    </div>
+<section>
+<h2>Hamari Services</h2>
+<div class="features">
+<div class="box">
+<h3>💻 Software Products</h3>
+<p>Alag-alag software ki details aur available prices dekhein.</p>
+</div>
+<div class="box">
+<h3>💰 Price Details</h3>
+<p>Product ki price aur availability WhatsApp par confirm karein.</p>
+</div>
+<div class="box">
+<h3>🟢 WhatsApp Support</h3>
+<p>Apne pasand ke product ke baare mein seedha sampark karein.</p>
+</div>
+</div>
+</section>
 
-    <div class="details">
-      <span class="tag">TATKAL BOOKING SOFTWARE</span>
+<footer>
+<p>© 2026 Prince Digital Store</p>
+<p>Software details aur support ke liye sampark karein.</p>
+</footer>
+</body>
+</html>
 
-      <h2>OCEAN Tatkal Software</h2>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Products | Prince Digital Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6ff;color:#172033}
+header{background:linear-gradient(120deg,#6d28d9,#2563eb);padding:20px;color:white}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+nav h2{margin:0;font-size:20px}
+nav a{color:white;text-decoration:none;margin:5px}
+.intro{text-align:center;padding:20px 12px}
+.intro p{line-height:1.6}
+.products{max-width:1100px;margin:auto;padding:10px 15px 35px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:white;border-radius:16px;overflow:hidden;box-shadow:0 5px 20px #00000012;border:1px solid #e4e8f0}
+.preview{padding:25px 15px;background:linear-gradient(135deg,#ede9fe,#dbeafe)}
+.screen{background:#172033;color:white;text-align:center;padding:20px 8px;border-radius:12px;min-height:135px}
+.screen h2{color:#c4b5fd;margin:5px}
+.screen p{font-size:13px}
+.details{padding:17px}
+.tag{font-size:11px;color:#6d28d9;font-weight:bold}
+.details h3{margin:10px 0}
+.price{font-size:25px;color:#6d28d9;font-weight:bold}
+.description{font-size:14px;line-height:1.6;min-height:45px}
+button{width:100%;border:0;background:linear-gradient(100deg,#7c3aed,#2563eb);color:white;font-size:15px;font-weight:bold;padding:13px;border-radius:10px;cursor:pointer;margin-top:12px}
+.note{text-align:center;background:#e9e4ff;padding:20px;margin:0 15px 25px;border-radius:12px;line-height:1.7}
+footer{background:#172033;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<h2>✦ Prince Digital Store</h2>
+<div>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
 
-      <p>
-        Software ki details, availability aur license
-        ke liye WhatsApp par sampark karein.
-      </p>
+<div class="intro">
+<h1>Our Software Products</h1>
+<p>Product chunein, price dekhein aur WhatsApp par order ki details poochhein.</p>
+</div>
 
-      <div>
-        <span class="price">₹1,799</span>
-        <span class="old">₹1,999</span>
-        <span class="discount">20% OFF</span>
-      </div>
+<div class="products" id="productList"></div>
 
-      <button onclick="orderProduct()">
-        🟢 WhatsApp par Order Karein
-      </button>
-    </div>
-  </div>
+<div class="note">
+<b>Order kaise karein?</b>
+<p>1. Apna product chunein.</p>
+<p>2. WhatsApp order button dabayein.</p>
+<p>3. Price aur availability confirm karein.</p>
+</div>
 
-  <div class="info">
-    <b>Order kaise karein?</b>
-    <p>1. WhatsApp order button par click karein.</p>
-    <p>2. Product ka message khul jayega.</p>
-    <p>3. Details confirm karke order karein.</p>
-  </div>
+<footer>© 2026 Prince Digital Store</footer>
+
+<script>
+const products = [
+ {name:"OCEAN",price:1599,description:"OCEAN Tatkal Software"},
+ {name:"ProMax",price:2500,description:"ProMax Tatkal Software"},
+ {name:"Starts",price:1400,description:"Starts Tatkal Software"},
+ {name:"Avatar",price:1600,description:"Avatar Tatkal Software"},
+ {name:"Gadar",price:2000,description:"Gadar Tatkal Software"},
+ {name:"Hitman",price:1700,description:"Hitman Tatkal Software"},
+ {name:"Bingo",price:1600,description:"Bingo Tatkal Software"},
+ {name:"Panda",price:2000,description:"Panda Tatkal Software"},
+ {name:"Orbit",price:2000,description:"Orbit Tatkal Software"},
+ {name:"Superman",price:2000,description:"Superman Tatkal Software"},
+ {name:"Ranger",price:2000,description:"Ranger Tatkal Software"},
+ {name:"WindowsTS",price:null,description:"WindowsTS Software"}
+];
+
+const list = document.getElementById("productList");
+
+products.forEach(function(product){
+ const card = document.createElement("div");
+ card.className = "card";
+
+ const preview = document.createElement("div");
+ preview.className = "preview";
+
+ const screen = document.createElement("div");
+ screen.className = "screen";
+
+ const title = document.createElement("h2");
+ title.textContent = product.name;
+
+ const subtitle = document.createElement("h3");
+ subtitle.textContent = "SOFTWARE";
+
+ const description = document.createElement("p");
+ description.textContent = "Digital Software Product";
+
+ screen.append(title, subtitle, description);
+ preview.appendChild(screen);
+
+ const details = document.createElement("div");
+ details.className = "details";
+
+ const tag = document.createElement("span");
+ tag.className = "tag";
+ tag.textContent = "DIGITAL PRODUCT";
+
+ const name = document.createElement("h3");
+ name.textContent = product.description;
+
+ const desc = document.createElement("p");
+ desc.className = "description";
+ desc.textContent = "Details, availability aur license ke liye WhatsApp karein.";
+
+ const price = document.createElement("div");
+ price.className = "price";
+ price.textContent = product.price === null
+   ? "Price poochhein"
+   : "₹" + product.price.toLocaleString("en-IN");
+
+ const button = document.createElement("button");
+ button.textContent = "🟢 WhatsApp par Order Karein";
+
+ button.addEventListener("click", function(){
+   const number = "919525151909";
+   const message = "Namaste, mujhe " + product.description +
+     " ke baare mein details chahiye. Price: " +
+     (product.price === null ? "Please batayein" : "₹" + product.price);
+   const url = "https://wa.me/" + number +
+     "?text=" + encodeURIComponent(message);
+   window.open(url, "_blank");
+ });
+
+ details.append(tag, name, desc, price, button);
+ card.append(preview, details);
+ list.appendChild(card);
+});
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Prince Digital Store</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f3f6ff;color:#172033}
+header{background:linear-gradient(120deg,#6d28d9,#2563eb);padding:20px;color:white}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+nav h2{font-size:20px;margin:0}
+nav a{color:white;text-decoration:none;margin:5px}
+main{max-width:650px;margin:35px auto;padding:0 15px}
+.card{background:white;border-radius:18px;padding:25px;box-shadow:0 8px 25px #00000012;text-align:center}
+.card p{line-height:1.8}
+.btn{display:block;padding:15px;margin-top:15px;background:#16a34a;color:white;text-decoration:none;border-radius:10px;font-weight:bold}
+.products{background:#ede9fe;color:#5b21b6}
+footer{background:#172033;color:white;text-align:center;padding:22px;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<h2>✦ Prince Digital Store</h2>
+<div>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+</header>
+
+<main>
+<div class="card">
+<h1>Contact Us</h1>
+<p>Prince Digital Store mein aapka swagat hai.</p>
+<p>Software ki price, availability aur license ki details ke liye sampark karein.</p>
+
+<a class="btn" href="https://wa.me/919525151909?text=Namaste%2C%20mujhe%20software%20ki%20details%20chahiye." target="_blank" rel="noopener">
+🟢 WhatsApp par Sampark Karein
+</a>
+
+<a class="btn products" href="products.html">
+🛍️ Sabhi Products Dekhein
+</a>
+
+<p>Order karne se pehle product ki details aur price confirm karein.</p>
+</div>
 </main>
 
 <footer>
-  © 2026 Prince Digital Store
+<p>© 2026 Prince Digital Store</p>
 </footer>
-
-<a class="whatsapp"
-   href="https://wa.me/919525151909"
-   target="_blank"
-   aria-label="WhatsApp">
-   ☎
-</a>
-
-<script>
-function orderProduct() {
-  const number = "919525151909";
-
-  const message =
-    "Namaste, mujhe OCEAN Tatkal Software ki details aur order karna hai.";
-
-  const url =
-    "https://wa.me/" + number +
-    "?text=" + encodeURIComponent(message);
-
-  window.open(url, "_blank");
-}
-</script>
-
-<img src="product1.jpg" alt="Product Photo" width="250"></body>
+</body>
 </html>
